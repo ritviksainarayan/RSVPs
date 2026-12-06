@@ -1,0 +1,29 @@
+90 transits; true orbit: P = 2557 d, e = 0.3, m2 = 10.0 MJup
+90 transits; single-star chi2 = 715
+importance sampling of 5e+06 prior draws: ESS = 217, top 400000 hold 100.0% of the posterior mass
+             0.16      0.50      0.84
+P_day    2236.719  3158.395  6598.412
+e           0.181     0.426     0.699
+m2_mjup    10.368    11.087    11.977
+inc_deg   117.266   125.148   142.428
+plx         9.972     9.990    10.004
+K_ms       99.518   137.997   160.721
+
+79 candidate dates from kitt_peak
+
+astrometry alone: P(pinned) = 0.036
+designed   4.06 bits, P(pinned) = 0.61  ['2027-01-17', '2027-12-11', '2028-09-08', '2029-09-11', '2030-08-21', '2031-10-27']
+even       3.90 bits, P(pinned) = 0.58  ['2027-01-01', '2027-12-27', '2028-12-29', '2029-12-16', '2030-12-27', '2031-12-30']
+ceiling    4.41 bits, P(pinned) = 0.75  (an RV on all 79 candidate dates)
+
+6 RVs: 7 of 4000 astrometric draws (with mirrors) remain effective
+NUTS, 16 x 125 draws: min bulk ESS = 43, max r_hat = 1.311
+importance sampling with the NUTS chains as proposal: ESS = 55100
+Fit(kind='joint', n_draws=2000, sampler='NUTS + importance', ess=55100) converged: True
+             0.16       0.5      0.84    truth
+P_day    2567.485  2596.769  2621.718  2556.75
+e           0.288     0.315     0.346     0.30
+m2_mjup    10.530    11.085    11.634    10.00
+inc_deg   115.739   121.550   126.572   120.00
+plx         9.969     9.985    10.001    10.00
+K_ms      136.771   145.457   156.625      NaN

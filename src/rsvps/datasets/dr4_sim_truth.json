@@ -1,0 +1,21 @@
+{
+  "source_id": 1,
+  "period_yr": 7.0,
+  "period_day": 2556.75,
+  "a_au": 3.6709150910752757,
+  "e": 0.3,
+  "m1_msun": 1.0,
+  "m2_mjup": 10.0,
+  "m2_msun": 0.009547919,
+  "inc_deg": 60,
+  "Omega_deg": 0.0,
+  "omega_deg": 90,
+  "tperi_mjd": 58109.598792546625,
+  "plx_mas": 10.0,
+  "pmra": 8.0,
+  "pmdec": -12.0,
+  "ref_epoch_mjd": 57936.375,
+  "G": 10.0,
+  "sigma_al_ccd_mas": 0.1567107301751277,
+  "n_transits": 90
+}
