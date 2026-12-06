@@ -13,8 +13,8 @@ draws. A wide histogram means the data do not say.
 ## The mirror orbit
 
 Astrometry sees the orbit projected on the sky. It cannot tell which half of the orbit is nearer
-to us. For every orbit there is a second one, with the argument of periastron \(\omega\) and the
-node \(\Omega\) both turned by 180°, that traces exactly the same path on the sky. The only
+to us. For every orbit there is a second one, with the argument of periastron $\omega$ and the
+node $\Omega$ both turned by 180°, that traces exactly the same path on the sky. The only
 observable difference is the radial velocity, which has the **opposite sign**.
 
 So an astrometric fit really describes two families of RV curves, and RSVPs carries both:
@@ -34,14 +34,14 @@ milliarcseconds. With the parallax that becomes a size in AU, and with the perio
 inclination a velocity. If the companion is **dark**, the wobble Gaia sees is the star's own, and
 the RV semi-amplitude follows from the astrometric orbit with no extra parameter:
 
-\[
+$$
 K \;=\; \frac{2\pi\, a_\star \sin i}{P\,\sqrt{1-e^2}},\qquad a_\star = \frac{a_0}{\varpi}.
-\]
+$$
 
 This tie is why a few RVs are so informative: they are compared with a curve whose amplitude,
 shape and phase the astrometry has already constrained, not with a free Keplerian. A companion
 that contributes light makes the photocentre move less than the star, so the tie would
-underestimate \(K\); RSVPs does not model that case.
+underestimate $K$; RSVPs does not model that case.
 
 ## Companion mass needs the star's mass
 
@@ -55,11 +55,11 @@ the companion mass includes it.
 The textbook way to choose observations is to maximise the *expected information gain*: simulate
 data from one draw, ask how well the data single it out among all draws, and average. With RVs
 at a few m/s and semi-amplitudes of hundreds of m/s, this breaks. Any two or three dates tell all
-the draws apart, so every schedule gets the maximum score, \(\log_2\) of the number of draws, and
+the draws apart, so every schedule gets the maximum score, $\log_2$ of the number of draws, and
 the search has nothing to distinguish them by.
 
 The reason is that the draws are sparse compared with what the RVs can resolve. The orbits that
-survive the RVs form a thin ridge, along which period, eccentricity, \(\omega\) and phase trade
+survive the RVs form a thin ridge, along which period, eccentricity, $\omega$ and phase trade
 off against each other. That ridge passes *between* the draws.
 
 RSVPs keeps this criterion as `rsvps.design.mutual_information` for comparison only.
@@ -67,7 +67,7 @@ RSVPs keeps this criterion as `rsvps.design.mutual_information` for comparison o
 ## Each draw stands for its neighbourhood
 
 `SolutionDesign` lets every draw represent the orbits around it. For each draw it stores the RV
-curve and how that curve changes when period, eccentricity, phase, \(\omega\) and amplitude
+curve and how that curve changes when period, eccentricity, phase, $\omega$ and amplitude
 change slightly, together with how far the astrometry lets those parameters move nearby
 (estimated from the draw's nearest neighbours). The family of RV curves is then a smooth
 distribution instead of a list of points, and the posterior after any set of RVs can be written
@@ -106,7 +106,7 @@ Three things to keep in mind:
 ## Bits
 
 `score` returns two numbers, `(bits, prob)`. `prob` is P(pinned). `bits` uses the same quantity
-on a logarithmic scale: the average of \(\log_2\) of the fraction in the box, minus the same
+on a logarithmic scale: the average of $\log_2$ of the fraction in the box, minus the same
 average with no RVs. One bit means the probability of the right solution has doubled.
 
 The search maximises bits, not P(pinned). The logarithm penalises schedules that *sometimes*

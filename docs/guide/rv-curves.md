@@ -35,14 +35,14 @@ Mirror rows differ from their originals only in `omega_deg` and `Omega_deg` (bot
 
 The companion mass solves
 
-\[
+$$
 \frac{m_2^3}{(m_1+m_2)^2} = \frac{a_\star^3}{P^2}\qquad(\mathrm{AU},\ \mathrm{yr},\ M_\odot),
-\]
+$$
 
 so it needs the primary mass. Each row gets its own primary mass drawn from a normal
 distribution with mean `m1` and standard deviation `m1_err` (never below 0.05 M_sun), which puts
-the stellar-mass uncertainty into the spread of `m2_mjup`. Roughly, a fractional error \(x\) on
-the primary mass adds \(\tfrac{2}{3}x\) to the companion mass.
+the stellar-mass uncertainty into the spread of `m2_mjup`. Roughly, a fractional error $x$ on
+the primary mass adds $\tfrac{2}{3}x$ to the companion mass.
 
 `m1_err` affects only `m1_msun`, `m2_mjup` and `a_au`. Period, eccentricity, angles, `K_ms` and
 the RV curves do not depend on the stellar mass. `m1_err=0` uses `m1` exactly.
@@ -58,7 +58,7 @@ post = res.param_table(m1=1.0, mirror=False)    # one row per draw, e.g. for his
 
 For histograms of period, eccentricity, mass or inclination the mirrors add nothing (they have
 identical values), so `mirror=False` halves the table. For anything involving RV curves or
-\(\omega\), \(\Omega\), keep them.
+$\omega$, $\Omega$, keep them.
 
 ## RV curves
 

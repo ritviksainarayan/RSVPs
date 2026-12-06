@@ -20,7 +20,7 @@ pip install -e .
 | `sim` | astromet, scanninglaw, requests | `rsvps.simulate` (simulated DR4 data) |
 | `epochalypse` | pyarrow, jaxoplanet | `rsvps.epochalypse` (the catalog add-on) |
 | `test` | pytest | running the tests |
-| `docs` | mkdocs-material, mkdocstrings | building this site |
+| `docs` | sphinx, myst-parser, furo | building this site |
 | `all` | `plot`, `sim` and `epochalypse` | |
 
 ```bash

@@ -13,7 +13,7 @@ returns a [`Fit`](../api/fitting.md).
 ## The model
 
 harv's `StandardGaiaAstrometry` model. Six parameters are sampled: period, eccentricity, phase
-of periastron, \(\cos i\), \(\omega\) and \(\Omega\). Six more enter the along-scan position
+of periastron, $\cos i$, $\omega$ and $\Omega$. Six more enter the along-scan position
 linearly and are integrated out analytically for every sampled orbit: the position offset (two),
 the proper motion (two), the parallax, and the size of the star's orbit.
 
@@ -63,7 +63,7 @@ is enough for medians and 68% intervals; the tails are then rough.
 |---|---|
 | period | log-uniform, 50 d to 15 000 d (41 yr) |
 | eccentricity | uniform on [0, 0.99] |
-| phase, \(\cos i\), \(\omega\), \(\Omega\) | uniform |
+| phase, $\cos i$, $\omega$, $\Omega$ | uniform |
 | parallax | half-normal, width 50 mas |
 | position offsets | normal, width 100 mas |
 | proper motion | normal, width set by a tangential velocity of 100 km/s at the parallax |
@@ -99,9 +99,10 @@ of the orbit; period and mass change much less. A population prior (for example 
 distribution fitted to RV planets) is reasonable for a sample but pulls a genuinely eccentric
 system toward low eccentricity. The default is uniform.
 
-!!! warning
-    With a non-uniform prior on a sampled parameter, `rsvps.fit_joint` cannot apply its
-    multi-mode correction and says so. See [Joint fit](joint-fit.md#priors).
+:::{warning}
+With a non-uniform prior on a sampled parameter, `rsvps.fit_joint` cannot apply its
+multi-mode correction and says so. See [Joint fit](joint-fit.md#priors).
+:::
 
 ## How many draws
 

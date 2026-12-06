@@ -78,7 +78,7 @@ too optimistic. In both cases the ranking was right.
 
 ## The joint sampler
 
-- On system A, NUTS alone gave \(\hat R\) of about 1.2 to 2 and did not converge with longer
+- On system A, NUTS alone gave $\hat R$ of about 1.2 to 2 and did not converge with longer
   runs. The chain-importance stage reached effective sample sizes from about 200 to 15 000
   depending on the schedule.
 - With three RVs, where direct reweighting of the astrometric draws is accurate, the
@@ -105,7 +105,7 @@ too optimistic. In both cases the ranking was right.
 
 **Of the design model**
 
-- It is linear around each draw. It degrades along strongly curved ridges and near \(e \to 1\).
+- It is linear around each draw. It degrades along strongly curved ridges and near $e \to 1$.
 - The local covariance is estimated from neighbouring draws and depends on `n_neigh` and `h`.
 - Inclination and primary mass are held fixed within a component when converting to companion
   mass.

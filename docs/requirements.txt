@@ -1,0 +1,10 @@
+# What the documentation build needs. The fitting stack (JAX, harv, ...) is
+# mocked in conf.py and is not required.
+sphinx>=8
+myst-parser>=4
+furo
+sphinx-copybutton
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+astropy>=6.0

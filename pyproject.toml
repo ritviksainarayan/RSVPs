@@ -44,7 +44,7 @@ plot = ["matplotlib>=3.8"]
 sim = ["astromet", "scanninglaw", "requests"]
 epochalypse = ["pyarrow>=26", "jaxoplanet"]
 test = ["pytest>=8"]
-docs = ["mkdocs-material>=9.5", "mkdocstrings[python]>=0.26"]
+docs = ["sphinx>=8", "myst-parser>=4", "furo", "sphinx-copybutton"]
 all = ["rsvps[plot,sim,epochalypse]"]
 
 [tool.setuptools.dynamic]

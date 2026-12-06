@@ -28,9 +28,9 @@ The elements describe the orbit of the **star** (the photocentre) about the bary
 
 | Element | Column | Convention |
 |---|---|---|
-| inclination \(i\) | `inc_deg` | 0° = face-on, counter-clockwise on the sky; 90° = edge-on; above 90° = clockwise |
-| ascending node \(\Omega\) | `Omega_deg` | position angle, north through east, of the node where the star moves **away** from us |
-| argument of periastron \(\omega\) | `omega_deg` | from that node to the star's periastron, along the motion |
+| inclination $i$ | `inc_deg` | 0° = face-on, counter-clockwise on the sky; 90° = edge-on; above 90° = clockwise |
+| ascending node $\Omega$ | `Omega_deg` | position angle, north through east, of the node where the star moves **away** from us |
+| argument of periastron $\omega$ | `omega_deg` | from that node to the star's periastron, along the motion |
 | time of periastron | `tperi_mjd` | MJD |
 | size of the star's orbit | `a0_mas` | angular semi-major axis, positive |
 | relative orbit | `a_au` | semi-major axis of the companion relative to the star |
@@ -38,7 +38,7 @@ The elements describe the orbit of the **star** (the photocentre) about the bary
 `rsvps.plotting.plot_orbit_angles` draws these.
 
 harv returns `a0` with a sign; a negative value is the same orbit as its absolute value with
-\(\omega + 180°\). `param_table` folds that into `omega_deg` and reports `a0_mas` positive. The
+$\omega + 180°$. `param_table` folds that into `omega_deg` and reports `a0_mas` positive. The
 raw arrays from `Fit.elements()` keep harv's sign.
 
 ## Radial velocity
@@ -47,11 +47,11 @@ raw arrays from `Fit.elements()` keep harv's sign.
 - Predicted curves are about the barycentre: no systemic velocity.
 - Measured RVs may have any constant offset; it is always fitted or marginalised.
 - `K_ms` is the semi-amplitude of the star, positive.
-- The RV curve is \(v(t) = K\,[\cos(\omega + f(t)) + e\cos\omega]\), with \(f\) the true anomaly.
+- The RV curve is $v(t) = K\,[\cos(\omega + f(t)) + e\cos\omega]$, with $f$ the true anomaly.
 
 ## The mirror
 
-\((\omega, \Omega) \rightarrow (\omega + 180°, \Omega + 180°)\) leaves the sky motion unchanged
+$(\omega, \Omega) \rightarrow (\omega + 180°, \Omega + 180°)$ leaves the sky motion unchanged
 and flips the sign of the RV. Astrometric fits carry both; joint fits carry the one the RVs
 chose. See [Concepts](concepts.md#the-mirror-orbit).
 
@@ -72,4 +72,4 @@ tolerance on the natural logarithm), absolute for eccentricity.
 | Source | Differs how | Use |
 |---|---|---|
 | astromet (`rsvps.simulate` inputs) | its `inc`, `Omega`, `omega` are not the ones above; inclination is `180 - inc` | `simulate.conventional_elements` |
-| epochalypse catalog | JD, radians, sky track rotated by 180°; \(\Omega\) = `Omega` − 180° | `epochalypse.truth_summary` |
+| epochalypse catalog | JD, radians, sky track rotated by 180°; $\Omega$ = `Omega` − 180° | `epochalypse.truth_summary` |

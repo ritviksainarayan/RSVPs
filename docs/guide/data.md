@@ -18,12 +18,12 @@ is J2017.5, `rsvps.DR4_REF_EPOCH_MJD = 57936.375`.
 
 Each transit measures the star's position along one direction only. For a single star,
 
-\[
+$$
 \eta_k = \Delta\alpha^{*}\sin\psi_k + \Delta\delta\cos\psi_k
 + \mu_{\alpha^{*}}\,\Delta t_k\sin\psi_k + \mu_{\delta}\,\Delta t_k\cos\psi_k + \varpi f_k ,
-\]
+$$
 
-with \(\psi_k\) the scan angle, \(f_k\) the parallax factor and \(\Delta t_k\) the time since the
+with $\psi_k$ the scan angle, $f_k$ the parallax factor and $\Delta t_k$ the time since the
 reference epoch.
 
 `rsvps.check_transits(tab)` validates a table (columns present, finite values, positive errors,
@@ -55,10 +55,12 @@ The reduction, for each transit:
 This is the reduction described in the Octofitter DR4 pre-release documentation. The bootstrap is
 seeded with the source id, so the same file always gives the same table.
 
-!!! warning "Column names"
-    The reader was written against the DR4 pre-release format and simulated files. Check the
-    column names and units of the real archive product against the table above before relying
-    on it, in particular that `scan_pos_angle` is in degrees and `epoch` in MJD.
+:::{admonition} Column names
+:class: warning
+The reader was written against the DR4 pre-release format and simulated files. Check the
+column names and units of the real archive product against the table above before relying
+on it, in particular that `scan_pos_angle` is in degrees and `epoch` in MJD.
+:::
 
 ## From your own arrays
 

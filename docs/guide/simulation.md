@@ -52,9 +52,10 @@ same position are offline.
 
 ## Angle conventions
 
-!!! warning
-    `inc`, `Omega` and `omega` passed to `simulate` are **astromet's inputs** and do not follow
-    the convention of the fit. Do not compare them with the posterior directly.
+:::{warning}
+`inc`, `Omega` and `omega` passed to `simulate` are **astromet's inputs** and do not follow
+the convention of the fit. Do not compare them with the posterior directly.
+:::
 
 `simulate.conventional_elements(truth)` returns the angles the fit should recover. It measures
 them from the simulated sky track and RV curve (a Thiele-Innes fit, with the RV sign settling

@@ -30,11 +30,13 @@ the campaign are shaded.
 
 `true_rv` is the true curve evaluated on the same times, if you have one (simulations).
 
-!!! note "Stale state"
-    The measured RVs, the joint fit and the true curve must belong to the same system and the
-    same schedule. In a notebook, after changing the system or rerunning the design, rerun the
-    cells that simulate the RVs and fit them before plotting. Measurements that do not sit on
-    the true curve are the symptom.
+:::{admonition} Stale state
+:class: note
+The measured RVs, the joint fit and the true curve must belong to the same system and the
+same schedule. In a notebook, after changing the system or rerunning the design, rerun the
+cells that simulate the RVs and fit them before plotting. Measurements that do not sit on
+the true curve are the symptom.
+:::
 
 ## Comparing posteriors
 
@@ -73,5 +75,5 @@ One row of ticks per schedule, with the candidate dates in grey behind. Seasons 
 fig = plotting.plot_orbit_angles(inc_deg=55, Omega_deg=60, omega_deg=65, e=0.3)
 ```
 
-Two views of the star's orbit, on the sky and in perspective, with \(i\), \(\Omega\) and
-\(\omega\) drawn in. Useful for explaining the [conventions](../conventions.md).
+Two views of the star's orbit, on the sky and in perspective, with $i$, $\Omega$ and
+$\omega$ drawn in. Useful for explaining the [conventions](../conventions.md).

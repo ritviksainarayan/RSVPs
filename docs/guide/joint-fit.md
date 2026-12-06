@@ -34,7 +34,7 @@ method while the posterior is broad. `sampler: "reweighted"`.
 **2. NUTS.** Otherwise the RVs have narrowed the posterior so much that the astrometric draws
 are too sparse. 16 NUTS chains are started from astrometric draws picked with a tempered RV
 likelihood, so that they spread over every region the RVs allow. If the chains agree
-(\(\hat R < 1.05\)), done. `sampler: "NUTS"`.
+($\hat R < 1.05$), done. `sampler: "NUTS"`.
 
 **3. Importance sampling from the chains.** If the chains disagree, the usual reason is that
 they sit in **separate solutions**. NUTS explores each but cannot move between them, so it
@@ -79,7 +79,7 @@ been tested systematically):
 ## Priors
 
 Stage 3 assumes the prior is flat in the sampled parameters: log-uniform in period and uniform
-in eccentricity, phase, \(\cos i\), \(\omega\) and \(\Omega\). That holds for the defaults and
+in eccentricity, phase, $\cos i$, $\omega$ and $\Omega$. That holds for the defaults and
 for `period_min` / `period_max` cuts. If `res` was fitted with another prior on one of these
 (say a Beta prior on eccentricity), stage 3 is skipped with a warning, and a multi-modal
 posterior is returned unconverged. Stages 1 and 2 are correct for any prior.

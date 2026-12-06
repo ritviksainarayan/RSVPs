@@ -1,4 +1,4 @@
-# rsvps
+# API reference
 
 The top-level namespace gathers the names most scripts need. They are loaded on first use, so
 `import rsvps` is fast and the numpy-only parts (design, observability, data) work without
@@ -17,3 +17,18 @@ importing JAX.
 | `__version__` | | package version |
 
 Submodules are attributes too: `rsvps.plotting`, `rsvps.simulate`, `rsvps.epochalypse`, and so on.
+
+```{toctree}
+:maxdepth: 1
+
+data
+fitting
+orbits
+design
+observability
+plotting
+simulate
+epochalypse
+datasets
+constants
+```

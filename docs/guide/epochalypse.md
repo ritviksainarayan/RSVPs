@@ -107,8 +107,8 @@ The catalog's conventions differ from the fit's in three ways that the reader ha
 | scan angle | radians | degrees |
 | sky track | jaxoplanet's `central_position`, entered rotated by 180° about the line of sight | as injected |
 
-In the convention of the fit the catalog angles are \(i\) = `inc`, \(\omega\) = `omega`,
-\(\Omega\) = `Omega` − 180°. `epx.conventional_elements(truth)` does not rely on that formula: it
+In the convention of the fit the catalog angles are $i$ = `inc`, $\omega$ = `omega`,
+$\Omega$ = `Omega` − 180°. `epx.conventional_elements(truth)` does not rely on that formula: it
 measures the angles from the injected sky track and the sign of the true RV, and returns the
 largest residual of that fit (`ti_fit_resid_mas`) as a check. `epx.true_sky(truth, t_mjd)` gives
 the injected reflex motion.

@@ -17,15 +17,13 @@ uncertain as before, while ten well-placed ones can settle it.
 
 ## What RSVPs does
 
-``` mermaid
-flowchart LR
-  A[Gaia epoch astrometry] --> B[fit]
-  B --> C[RV curve of every posterior draw]
-  C --> D[SolutionDesign: score and choose dates]
-  O[observable dates from your site] --> D
-  D --> E[observe]
-  E --> F[fit_joint]
-  B --> F
+```text
+Gaia epoch astrometry ──> fit ──> RV curve of every posterior draw ──┐
+                           │                                         v
+                           │      observable dates ──> SolutionDesign: score and choose dates
+                           │        from your site                   │
+                           v                                         v
+                       fit_joint <──────────────────────────────── observe
 ```
 
 1. **[`rsvps.fit`](guide/astrometric-fit.md)** fits one dark companion to the epoch astrometry
@@ -57,3 +55,40 @@ RSVPs assumes **one companion** that is **dark** (it contributes no light, so th
 Gaia tracks is the star), a **known primary mass** with an uncertainty you supply, and RVs with
 **one zero point and one uncertainty**. Stellar jitter, several instruments and second
 companions are not modelled.
+
+```{toctree}
+:hidden:
+:caption: Getting started
+
+installation
+quickstart
+concepts
+```
+
+```{toctree}
+:hidden:
+:caption: User guide
+
+guide/data
+guide/astrometric-fit
+guide/rv-curves
+guide/observability
+guide/design
+guide/joint-fit
+guide/plotting
+guide/simulation
+guide/epochalypse
+guide/performance
+```
+
+```{toctree}
+:hidden:
+:caption: Reference
+
+conventions
+method
+validation
+troubleshooting
+api/index
+changelog
+```

@@ -6,10 +6,12 @@ The whole pipeline on the simulated system that ships with RSVPs. The same steps
 The system: a 10 M_J companion on a 7-year orbit with e = 0.3 around a 1 M_sun star at 100 pc.
 Seven years is longer than the 5.5 years of DR4, so Gaia sees only part of the orbit.
 
-!!! note "Run time"
-    With the settings below, on a laptop: the astrometric fit about a minute, the date search
-    about four, the joint fit about two. `python examples/quickstart.py --quick` uses reduced
-    settings (output shown at the end of this page).
+:::{admonition} Run time
+:class: note
+With the settings below, on a laptop: the astrometric fit about a minute, the date search
+about four, the joint fit about two. `python examples/quickstart.py --quick` uses reduced
+settings (output shown at the end of this page).
+:::
 
 ## 0. Data
 
@@ -111,8 +113,8 @@ plotting.plot_posteriors({"astrometry + RVs": joint.param_table(m1=M1),
 `python examples/quickstart.py --quick` (6 RVs, fewer prior draws and mixture components)
 prints:
 
-```
---8<-- "docs/_quickstart_output.txt"
+```{literalinclude} _quickstart_output.txt
+:language: text
 ```
 
 Reading it:

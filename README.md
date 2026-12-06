@@ -50,12 +50,14 @@ The fits run on [harv](https://github.com/adrn/harv) (JAX). No GPU is needed.
 
 ## Documentation
 
-The `docs/` folder is a MkDocs site:
+The `docs/` folder is a Sphinx site (Markdown pages, API reference from the docstrings):
 
 ```bash
 pip install -e ".[docs]"
-mkdocs serve          # http://127.0.0.1:8000
+sphinx-build -b html docs docs/_build/html      # then open docs/_build/html/index.html
 ```
+
+`.readthedocs.yaml` builds the same site on Read the Docs.
 
 Start with `docs/quickstart.md` and `docs/concepts.md`. `examples/quickstart.py` runs the
 whole pipeline on the bundled system, and `examples/rv_followup.ipynb` is the same as a

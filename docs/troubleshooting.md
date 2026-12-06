@@ -45,7 +45,7 @@ Before suspecting the code:
 
 - **Angles.** Compare in the fit's convention. For simulated data use
   `simulate.conventional_elements`; for epochalypse use `epochalypse.truth_summary`.
-- **Mirror.** For an astrometric fit, \(\omega\) and \(\Omega\) are only determined up to 180°
+- **Mirror.** For an astrometric fit, $\omega$ and $\Omega$ are only determined up to 180°
   in both.
 - **Period cut.** `period_min` removes shorter periods by assumption.
 - **Primary mass.** The companion mass scales with roughly the 2/3 power of `m1`.
